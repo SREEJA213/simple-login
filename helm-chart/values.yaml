@@ -1,0 +1,12 @@
+image:
+  repository: gandlasreeja/simple-login-app
+  tag: latest
+  pullPolicy: IfNotPresent
+
+service:
+  type: NodePort
+  port: 80
+
+containerPort: 80
+
+replicaCount: 1
